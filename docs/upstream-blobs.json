@@ -1,0 +1,193 @@
+{
+  "source_repository": "KirtusJ/pcp-os",
+  "source_commit": "fd42b4f0397e70f0843c48524ac9488fded702f2",
+  "source_core_tree": "09bc970ba6baf623c8448a63de4462923ceb8a8a",
+  "source_vectors_tree": "1262a395cc719615455084ae944bf0c533e448d9",
+  "files": [
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/Cargo.toml",
+      "destination_path": "crates/pcpos-core/Cargo.toml",
+      "git_blob_sha": "6b004fb8a9df11eba816d5f7a02d52ac8b1904f7",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/acr.rs",
+      "destination_path": "crates/pcpos-core/src/acr.rs",
+      "git_blob_sha": "d284ee907092e6b064890480e2a7baf6b19cc2e2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/authority.rs",
+      "destination_path": "crates/pcpos-core/src/authority.rs",
+      "git_blob_sha": "606ef0a92b8e1835c19d2ff82b149d5671968551",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/cap.rs",
+      "destination_path": "crates/pcpos-core/src/cap.rs",
+      "git_blob_sha": "d096be08c6659d46ac024eefa4d14730d8da3f11",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/ledger.rs",
+      "destination_path": "crates/pcpos-core/src/ledger.rs",
+      "git_blob_sha": "fa9c517c176e400cb628362bb1e972d2585558d0",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/lib.rs",
+      "destination_path": "crates/pcpos-core/src/lib.rs",
+      "git_blob_sha": "b1131b06e26dc209c1e4ae24d7158e458658173b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/machine.rs",
+      "destination_path": "crates/pcpos-core/src/machine.rs",
+      "git_blob_sha": "2761f24a811feadb2a1597bb0f2b4054a475f3f2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/r1.rs",
+      "destination_path": "crates/pcpos-core/src/r1.rs",
+      "git_blob_sha": "d7238bf7dddbed6133c5b85108df9e60673e323e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/task.rs",
+      "destination_path": "crates/pcpos-core/src/task.rs",
+      "git_blob_sha": "5d544a8553caf90c059965b232399dfc3662b489",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/src/value.rs",
+      "destination_path": "crates/pcpos-core/src/value.rs",
+      "git_blob_sha": "d4c4642d30b9d4d987d13996163b9b7f1b125a13",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/guards.rs",
+      "destination_path": "crates/pcpos-core/tests/guards.rs",
+      "git_blob_sha": "b6d41c8e357c4de598a6cc872071b84e51773c4c",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/machines.rs",
+      "destination_path": "crates/pcpos-core/tests/machines.rs",
+      "git_blob_sha": "0b209cc4008ffc5e08fdccf63411fe18b18bb039",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/recursion.rs",
+      "destination_path": "crates/pcpos-core/tests/recursion.rs",
+      "git_blob_sha": "859fdf9c6f279124c526722ec2e1806ee0b1e14d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/tasks.rs",
+      "destination_path": "crates/pcpos-core/tests/tasks.rs",
+      "git_blob_sha": "a96de1d49e2457818338445b5f964c1c208408da",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/vectors.rs",
+      "destination_path": "crates/pcpos-core/tests/vectors.rs",
+      "git_blob_sha": "859a6afcb19bd5bc3a04d353696d4807cbea3c2b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-core/tests/walks.rs",
+      "destination_path": "crates/pcpos-core/tests/walks.rs",
+      "git_blob_sha": "9b821bd9179f11a9fbc89e8670d2e0f8e179be6d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/.gitattributes",
+      "destination_path": "vectors/.gitattributes",
+      "git_blob_sha": "d44a43ba45d768b72c0b7f73e8338eaf4eed3123",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/README.md",
+      "destination_path": "vectors/README.md",
+      "git_blob_sha": "a11cab77dd541fa41f53e3ed59e2274660a4d642",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/canonical.json",
+      "destination_path": "vectors/canonical.json",
+      "git_blob_sha": "b92aace4be8224876b69b04fc663f727123be150",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/machines.tsv",
+      "destination_path": "vectors/machines.tsv",
+      "git_blob_sha": "dd1a234907f8117df5191106c544b3ff516040ad",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_fphpm_exercise.expected.json",
+      "destination_path": "vectors/register_fphpm_exercise.expected.json",
+      "git_blob_sha": "5a56d4c6b2131b4994ace9d7b8523257af2288e8",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_fphpm_exercise.jsonl",
+      "destination_path": "vectors/register_fphpm_exercise.jsonl",
+      "git_blob_sha": "12144c498d1f146cef09abb7ba75960dd24058fe",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_reference.expected.json",
+      "destination_path": "vectors/register_reference.expected.json",
+      "git_blob_sha": "1d7c035753c59d6480873bc6c1ae49002404b76e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_reference.jsonl",
+      "destination_path": "vectors/register_reference.jsonl",
+      "git_blob_sha": "0eaebb1af085ad1a7255b4966aa5f822981c2cca",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_scenario.expected.json",
+      "destination_path": "vectors/register_scenario.expected.json",
+      "git_blob_sha": "b47ac61e6c4143ee4269682738aeec8330070331",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/register_scenario.jsonl",
+      "destination_path": "vectors/register_scenario.jsonl",
+      "git_blob_sha": "e4891859c5333586d8914bcaa4d7d0e092dca0a4",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/vectors/scenario_inputs.jsonl",
+      "destination_path": "vectors/scenario_inputs.jsonl",
+      "git_blob_sha": "4660feb00442e509d3ccc2d502881b5fbfbead41",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/crates/pcpos-host/src/vectors.rs",
+      "destination_path": "tools/pcpos-vectors/src/main.rs",
+      "git_blob_sha": "687dc467231e7b291893072cc5c942b971b48893",
+      "mode": "100644"
+    },
+    {
+      "source_path": "PCP_OS_Rust/NOTICE.md",
+      "destination_path": "NOTICE.md",
+      "git_blob_sha": "6d9acc0eac63104845923cf4b3323c114b0b4afc",
+      "mode": "100644"
+    },
+    {
+      "source_path": "RUST_PRIMACY.md",
+      "destination_path": "RUST_PRIMACY.md",
+      "git_blob_sha": "dbf0e66c707dce2f0b66cfca3f5985b90ccb39fc",
+      "mode": "100644"
+    }
+  ],
+  "derived_lock_source": {
+    "path": "PCP_OS_Rust/Cargo.lock",
+    "git_blob_sha": "237d08825463f60c9c948e8a51e5764e9e4d1c4b"
+  },
+  "verification_status": "destination blob identities to be checked against committed tree; runtime validation pending"
+}
