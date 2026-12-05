@@ -1,0 +1,10 @@
+[package]
+name = "pcpos-vectors"
+description = "Hosted fixture generator for the imported PCP OS integrity core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[dependencies]
+pcpos-core = { path = "../../crates/pcpos-core" }

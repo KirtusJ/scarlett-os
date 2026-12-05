@@ -1,0 +1,42 @@
+name: Rust core acceptance
+on:
+  pull_request:
+  push:
+    branches: [main, "port/rust-core"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      CARGO_TERM_COLOR: never
+      RUST_TOOLCHAIN: "1.97.0"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install upstream toolchain
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --no-self-update
+          rustup default "$RUST_TOOLCHAIN"
+          rustc --version --verbose
+      - name: Build locked workspace
+        run: cargo build --locked --release --workspace
+      - name: Generate fixtures and reject baseline changes
+        run: |
+          cargo run --locked --release --bin pcpos-vectors -- vectors
+          git diff --exit-code -- vectors
+          python -c "from pathlib import Path; import hashlib; actual=hashlib.sha256(Path('vectors/guard_cases.jsonl').read_bytes()).hexdigest(); print(actual); assert actual == 'b37c859041f66065413d0a5d07824614b370acc451b681abbe08bbabd88e3e33', 'guard baseline digest mismatch: investigate'"
+      - name: Run every inherited core test
+        run: cargo test --locked --release --workspace
